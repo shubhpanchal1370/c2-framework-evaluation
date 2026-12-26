@@ -1,0 +1,12 @@
+# Microsoft Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Git
+*.tmp
+*.temp
